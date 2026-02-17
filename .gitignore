@@ -1,0 +1,6 @@
+venv/
+chroma/
+chroma-index.tar.gz
+.index-version
+__pycache__/
+*.pyc
